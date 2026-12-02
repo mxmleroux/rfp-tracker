@@ -6751,92 +6751,6 @@
     "pass_reason": "Deadline elapsed without action"
   },
   {
-    "id": "rfp-0dfa9bdda4de",
-    "rfp_title": "CN260642 - Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service",
-    "issuing_entity": "Kent County Council",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "DoLS Mental Health Assessment. This is not a call for competition, this is to express interest in this opportunity. Kent County Council (KCC) are anticipating procuring a DoLS Mental Health Assessment with the tender anticipated to launch in November 2026; Kent County Council does not guarantee this. The opportunity that launches will seek a supplier, working in conjunction with Kent DoLS Service, to arrange and complete these assessments, through the delivery of a Mental Health Assessment Service. The assessments must be undertaken by Section 12 doctors, who are also full members of the Royal College of Psychiatrists, and/or on the GMC Specialist Register as a specialist in psychiatry; and, where appropriate, those assessors must complete recommendations under the Mental Capacity Act. KCC propose a Service Commencement date of 1 May 2027. The Service Contract is expected to be for 2 years, with a possible extension of up 2 years.",
-    "budget_eur": 1282285,
-    "deadline": "2026-11-01",
-    "relevance_score": 43.8,
-    "win_probability": "Medium",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 80,
-    "timeline_score": 66.7,
-    "competitive_score": 70,
-    "strategic_value_score": 0.0,
-    "advisory_bonus": 0,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "medium",
-    "rfp_type": "unknown",
-    "deadline_status": "closing_soon",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "7f535a4e-3109-4949-8360-fa64a7b00df9-917284",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": []
-    },
-    "date_found": "2026-10-10",
-    "scored_at": "2026-10-10T11:58:08.180553",
-    "last_updated": "2026-10-11",
-    "added_date": "2026-10-10",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-10T11:58:08.180559",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
     "id": "rfp-746d9115d9b5",
     "rfp_title": "Supply of Army Branded Clothing",
     "issuing_entity": "UNITE PROCUREMENT UK LIMITED",
@@ -8143,7 +8057,7 @@
     "scored_at": "2026-10-31T11:44:23.488964",
     "last_updated": "2026-11-02",
     "added_date": "2026-10-31",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -8152,7 +8066,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-39a9395c00bb",
@@ -8403,7 +8317,7 @@
     "scored_at": "2026-11-03T13:41:02.929786",
     "last_updated": "2026-11-03T13:41:02.929787",
     "added_date": "2026-11-03",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -8412,7 +8326,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-8eed725a391a",
@@ -9375,7 +9289,7 @@
     "scored_at": "2026-11-06T13:47:23.833195",
     "last_updated": "2026-11-23",
     "added_date": "2026-11-06",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -9384,7 +9298,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-c4b9e7f74342",
@@ -11482,7 +11396,7 @@
     "scored_at": "2026-11-18T15:09:49.215754",
     "last_updated": "2026-11-24",
     "added_date": "2026-11-18",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -11491,7 +11405,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-1fe4e4c56c52",
@@ -12102,6 +12016,266 @@
       {
         "status": "New",
         "date": "2026-11-30T18:27:57.287480",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-9490feda8b0d",
+    "rfp_title": "CA18766 - Hartlepool College of Further Education - Supply, Install and Training of a new Financial System",
+    "issuing_entity": "Hartlepool College of Further Education",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Hartlepool College wish to understand the capacity and level of expertise within the market to deliver this project.  NB: This information is requested to allow Hartlepool College to gauge the size and type of organisations interested in providing the service. This information will form part of a general themed feedback only. Information regarding individual organisations will not be published.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18766.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18766 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+    "budget_eur": 140400,
+    "deadline": "",
+    "relevance_score": 47.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 60,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 6,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [
+      "Consulting-only RFP – no platform requirement detected. ClimateView may fit as sub-component."
+    ],
+    "score_confidence": "medium",
+    "rfp_type": "consulting_only",
+    "deadline_status": "unknown",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "fa19e929-6572-4d93-8aab-2f34a182d684-923059",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-02",
+    "scored_at": "2026-12-02T01:19:18.579632",
+    "last_updated": "2026-12-02T01:19:18.579633",
+    "added_date": "2026-12-02",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-02T01:19:18.579640",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-b6434008473d",
+    "rfp_title": "Biometric Remote Enrolment Trials (Mobile Devices) - Phase 2",
+    "issuing_entity": "Home Office",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "The Home Office is conducting a market engagement process and request for information from suppliers with remote ID verification capability based around an application for mobile devices with the capability to collect biometric information. Suppliers are invited to engage in an RFI and provide an assessment of technology readiness of any proposed solution.\r\n\r\nAdditional information: \r\nContact fbiscommercial@homeoffice.gov.uk to express interest in this opportunity. Suppliers will be asked to complete an NDA before involvement in any engagement activity.",
+    "budget_eur": null,
+    "deadline": "",
+    "relevance_score": 39.0,
+    "win_probability": "Low",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 50,
+    "timeline_score": 60,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "unknown",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "f1712f2a-96ca-4764-84c6-20aa1c3bf95c-923058",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-02",
+    "scored_at": "2026-12-02T01:19:18.580037",
+    "last_updated": "2026-12-02T01:19:18.580038",
+    "added_date": "2026-12-02",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-02T01:19:18.580043",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-aa214512b4d0",
+    "rfp_title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
+    "issuing_entity": "Kent County Council",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Kent County Council (KCC) are seeking to procure a  Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service.\r\n      This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to arrange and complete these assessments, through the delivery of a DoLS Mental Health Assessment Service. The assessments must be undertaken by Section 12 doctors, who are also full members of the Royal College of Psychiatrists, and/or on the GMC Specialist Register as a specialist in psychiatry; and, where appropriate, those assessors must complete recommendations under the Mental Capacity Act.\r\n      KCC propose to begin mobilisation of the Service from April 2027, with a Service Commencement date of 1 May 2027.\r\n      The Service Contract is expected to be for 2 years, with a possible extension of up 2 years.",
+    "budget_eur": 1282285,
+    "deadline": "2027-01-08",
+    "relevance_score": 47.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "db5babc0-ec68-4677-ad95-54886924ae12-923001",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-02",
+    "scored_at": "2026-12-02T01:19:18.581579",
+    "last_updated": "2026-12-02T01:19:18.581580",
+    "added_date": "2026-12-02",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-02T01:19:18.581586",
         "by": "scanner"
       }
     ],
