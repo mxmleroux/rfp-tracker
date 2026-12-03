@@ -6577,94 +6577,6 @@
     "pass_reason": ""
   },
   {
-    "id": "rfp-ff7525a4e44b",
-    "rfp_title": "TD2340 - Framework for Highways Services",
-    "issuing_entity": "Derby City Council",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "The Council is seeking to establish a multi-supplier Highways Framework Agreement to support the delivery of highway maintenance, improvement, construction, specialist services, materials supply, plant hire and associated activities across the highway network and related infrastructure.\r\n\r\nThe Framework will provide a compliant and flexible route to market for planned and reactive works and services and will be divided into the following 11 lots:\r\n\r\nLot 1 - Road Markings & High Friction Surfacing\r\nLot 2 - Road Restraint Systems\r\nLot 3 - Temporary Traffic Management\r\nLot 4 - Traffic Signals\r\nLot 5 - Multi-Disciplined\r\nLot 6 - Carriageway Maintenance\r\nLot 7 - Carriageway and Footway Surface Treatments\r\nLot 8 - Hire of Equipment (with/without Operators)\r\nLot 9 - Haulage with Driver\r\nLot 10 - Supply of Asphalt\r\nLot 11 - Highways Resource Support\r\n\r\nThe Framework has an estimated core value of £72 million over its full term. In anticipation of Local Government Reorganisation (LGR), the Council reserves the right to vary the scope, value and volume of services procured through the Framework. Should additional requirements arise as a result of LGR, the total estimated Framework value may increase to a maximum of £108 million.\r\n\r\nThe values attributed to individual lots are indicative only and do not represent any guarantee of expenditure. Actual spend may vary between lots depending on operational requirements, available funding and any changes arising from LGR.\r\n\r\nCall-off contracts may include highway maintenance works, specialist highway services, traffic management, supply of materials, plant and equipment hire, haulage services and resource support. Requirements may range from small-scale reactive works to larger planned maintenance and capital improvement schemes.\r\n\r\nAppointment to the Framework does not guarantee any minimum value or volume of work. Call-off contracts may be awarded by direct award and/or further competition in accordance with the Framework terms an",
-    "budget_eur": null,
-    "deadline": "2026-11-02",
-    "relevance_score": 45.2,
-    "win_probability": "Medium",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 50,
-    "timeline_score": 81.5,
-    "competitive_score": 70,
-    "strategic_value_score": 27.0,
-    "advisory_bonus": 0,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "high",
-    "rfp_type": "unknown",
-    "deadline_status": "open",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "6c9bc3b0-a6c1-4686-982d-a8b85fe75838-916862",
-    "procurement_process": {
-      "type": "Framework Agreement",
-      "rounds": "Multiple call-offs",
-      "details": [
-        "Framework with potential mini-competitions"
-      ]
-    },
-    "date_found": "2026-10-07",
-    "scored_at": "2026-10-07T12:43:25.565928",
-    "last_updated": "2026-10-07T12:43:25.565930",
-    "added_date": "2026-10-07",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-07T12:43:25.565935",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
     "id": "rfp-d4edb160de84",
     "rfp_title": "CA18544 - Well-Led Review of Avon and Wiltshire Mental Health Partnership NHS Trust",
     "issuing_entity": "Avon and Wiltshire Mental Health Partnership NHS trust",
@@ -6745,94 +6657,6 @@
       {
         "status": "New",
         "date": "2026-10-10T11:58:08.179983",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
-    "id": "rfp-746d9115d9b5",
-    "rfp_title": "Supply of Army Branded Clothing",
-    "issuing_entity": "UNITE PROCUREMENT UK LIMITED",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform.\r\n\r\nThe authority requires the supply of a standardised package of Army-branded clothing. Providing practical, recognisable and consistent clothing for public-facing recruitment and engagement events, routine travel and outdoor activity. \r\n\r\nA consistent clothing package is required to improve professional presentation, support Army branding and provide practical clothing suitable for the environments in which the teams operate.\r\n\r\nProvide a consistent and professional Army identity across Arms & Services Engagement Teams.\r\nProvide practical clothing suitable for travel, public events and outdoor engagement activity.\r\n\r\nDeliver a one-off issue that requires no ongoing maintenance, repair or replacement commitment from the Authority.\r\n\r\nIncluded: manufacture, Army branding, packaging and delivery of complete clothing packages in the sizes confirmed by the Authority.\r\nIncluded: one coordinated delivery, unless an alternative delivery schedule is agreed in writing by the Authority.\r\nExcluded: recurring supply, replacement for loss or damage, repair, laundering, alteration after acceptance, and ongoing stock management.\r\n\r\nRequirements\r\nThe Contractor shall provide complete clothing packages. Each package shall contain:\r\nOne quilted puffer jacket.\r\nOne softshell jacket.\r\nOne pair of stretch trousers.\r\nThree moisture-wicking T-shirts.\r\nThree pairs of physical training shorts.\r\n\r\n\r\nThe Unite Procurement Platform\r\n(Unite | Simplify indirect procurement with our smarter platform) offers a compliant route to market for UK Public Sector organisations to manage low-value, high-volume procurement.\r\nHow to Apply\r\nInterested suppliers should register their interest by contacting Unite Procurement UK Limited and provide details of their product range, modification capabilities, and maintenance services. Further information on th",
-    "budget_eur": 409500,
-    "deadline": "2026-11-02",
-    "relevance_score": 50.6,
-    "win_probability": "Medium",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 100,
-    "timeline_score": 48.3,
-    "competitive_score": 70,
-    "strategic_value_score": 0.0,
-    "advisory_bonus": 3,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "high",
-    "rfp_type": "platform",
-    "deadline_status": "closing_soon",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "0413756e-7026-40e4-9dec-ac1a9a886a1c-917795",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": [
-        "Presentation or demo may be required"
-      ]
-    },
-    "date_found": "2026-10-16",
-    "scored_at": "2026-10-16T10:46:52.401435",
-    "last_updated": "2026-10-18",
-    "added_date": "2026-10-16",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-16T10:46:52.401441",
         "by": "scanner"
       }
     ],
@@ -7265,7 +7089,7 @@
     "scored_at": "2026-10-23T11:04:36.757232",
     "last_updated": "2026-10-23T11:04:36.757234",
     "added_date": "2026-10-23",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -7274,7 +7098,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-ad44260c550d",
@@ -9025,7 +8849,7 @@
     "scored_at": "2026-11-05T14:03:03.673960",
     "last_updated": "2026-11-05T14:03:03.673961",
     "added_date": "2026-11-05",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -9034,7 +8858,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-36c269e9dbff",
@@ -11942,7 +11766,7 @@
     "country": "GB",
     "market": "UK + Ireland",
     "description": "Clanfield Parish Council is inviting tenders from suitably qualified and experienced contractors for the provision of grounds maintenance services across the Parish.\r\n\r\nThe four-year contract will run from: 1 April 2027 to 31 March 2031\r\n\r\nThe contract covers the maintenance of more than 20 hectares (50 acres) of Parish Council land, including:\r\n\r\n•\tSports fields and recreation grounds\r\n•\tPublic open spaces and village greens\r\n•\tChildren's play areas\r\n•\tAllotments\r\n•\tVerges and amenity grass areas\r\n•\tHedge cutting\r\n•\tLandscaped areas\r\n\r\nThe Council is looking for a reliable and experienced contractor who can deliver a consistently high-quality service and help maintain our open spaces to a safe, attractive and environmentally responsible standard.\r\n\r\nFull tender documentation, specifications and details of how to submit a tender are available on the Council's website. \r\nSite visits can also be arranged by prior appointment.\r\n\r\nTender deadline: 15th January 2027\r\n\r\nWebsite: www.clanfield.pc.org.uk",
-    "budget_eur": 52650,
+    "budget_eur": 210600,
     "deadline": "2027-01-15",
     "relevance_score": 50.5,
     "win_probability": "Medium",
@@ -12008,7 +11832,7 @@
     },
     "date_found": "2026-11-30",
     "scored_at": "2026-11-30T18:27:57.287476",
-    "last_updated": "2026-11-30T18:27:57.287477",
+    "last_updated": "2026-12-03",
     "added_date": "2026-11-30",
     "status": "New",
     "notes": "",
@@ -12276,6 +12100,92 @@
       {
         "status": "New",
         "date": "2026-12-02T01:19:18.581586",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-6b3244326129",
+    "rfp_title": "Refurbishment and Reinstatement of Lynx Gymnastics",
+    "issuing_entity": "SDMC Consultants Ltd",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "The proposed project involves the refurbishment and modernisation of the existing gymnastics training centre, owned and managed by Lynx Gymnastics. The proposal is to reinstate and restore the gym to a functional state, which requires substantial reinstatement and refurbishments to rectify the damages done by the fire incident that took place in May 2026. The scheme retains the original structure, including the façade, while the interior will be refurbished and re-planned. This includes minor internal structural alterations and improvements to accessibility. \r\n      Scope of Works Includes:\r\n      1. Phase A: Make Safe, Security and Enabling Works \r\n      2. Phase B: Fire Damage Removal and Decontamination \r\n      3. Phase C: Structural Repair and Strengthening \r\n      4. Phase D: Restoration of Building Envelope and internal finishes and fabrics\r\n      5. Phase E: Installation of Gymnastics-specific equipment (to be provided by the client)\r\n      6. Phase F: M&E and Plumbing Services\r\n      7. Phase G: Fire Safety Compliance and regulatory Upgrades\r\n\r\nAdditional information: As per the ITT this is a Prime Cost JCT Tender. Please submit costing based on target cost included within the ITT.\r\n        \r\n        Accompanied Site Visits: Site inspections at 70 Rabans Cl, Aylesbury HP19  8RS are strictly by prior appointment during the dates stipulated within the ITT. Contractors are strongly encouraged to inspect existing M&E incoming capacities, structural layouts, party-wall conditions, and external garden levels prior to submitting pricing.\r\n        \r\n        Unoccupied Site / DBS Exemption: The building is vacant and unoccupied; full site possession will transfer to the Principal Contractor under CDM Regulations 2015. Enhanced DBS clearance is NOT required for construction operatives.\r\n        \r\n        Clarifications (RFIs): All technical or commercial queries during the tender period must be submitted through this portal's messaging function or to the email address",
+    "budget_eur": 1170000,
+    "deadline": "2026-12-09",
+    "relevance_score": 42.0,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 15,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 3,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "high",
+    "rfp_type": "unknown",
+    "deadline_status": "urgent",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b-923161",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-03",
+    "scored_at": "2026-12-03T06:19:40.964688",
+    "last_updated": "2026-12-03T06:19:40.964689",
+    "added_date": "2026-12-03",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-03T06:19:40.964693",
         "by": "scanner"
       }
     ],
