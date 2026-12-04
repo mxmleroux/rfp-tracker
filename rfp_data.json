@@ -8585,7 +8585,7 @@
     "scored_at": "2026-11-04T13:49:57.478426",
     "last_updated": "2026-11-04T13:49:57.478427",
     "added_date": "2026-11-04",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -8594,7 +8594,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-98946a3a1b3c",
@@ -8673,7 +8673,7 @@
     "scored_at": "2026-11-05T14:03:03.670521",
     "last_updated": "2026-11-05T14:03:03.670522",
     "added_date": "2026-11-05",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -8682,7 +8682,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-2b7bfa23272c",
@@ -12186,6 +12186,182 @@
       {
         "status": "New",
         "date": "2026-12-03T06:19:40.964693",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-981e867e329f",
+    "rfp_title": "Specialist Engineering Surveying Personnel",
+    "issuing_entity": "Ferrovial BAM Rail Systems",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "FBJV is seeking an agency / survey companies to provide engineering surveyors and topographical surveyors to support a major UK high-speed rail infrastructure project.\r\n      \r\n      Required roles include:\r\n      \r\n      \r\n      \r\n      Senior Engineering Control Surveyor\r\n      Engineering Control Surveyor\r\n      Senior Topographical Surveyor\r\n      Topographical Surveyor\r\n      Senior Engineering Surveyor\r\n      Engineering Surveyor\r\n      Assistant Surveyors\r\n      \r\n      \r\n      This opportunity involves the provision of suitably qualified personnel to support the delivery of the designed survey control network for approx. 40km, which forms the first in type area / accelerated design. The Topographical Engineering Survey Baseline.   \r\n      Surveying activities pertaining to the delivery of a survey control network through tunnels, viaducts and open route to an accuracy of to the required HS2 accuracies for Track. \r\n      Surveying activities pursuant to the production of the as-built data and models through tunnels, viaducts and open route to an accuracy of to the required HS2 accuracies for Track.\r\n      Companies / Agencies should demonstrate experience supplying Specialist Engineering Surveying Personnel for complex infrastructure projects and be capable of providing personnel with relevant technical expertise and industry knowledge.",
+    "budget_eur": 2925000,
+    "deadline": "2026-12-18",
+    "relevance_score": 39.2,
+    "win_probability": "Low",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 37.2,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 3,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [
+      "Consulting-only RFP – no platform requirement detected. ClimateView may fit as sub-component."
+    ],
+    "score_confidence": "medium",
+    "rfp_type": "consulting_only",
+    "deadline_status": "closing_soon",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "85f490a7-dd51-4644-af82-e783d4fe2d4c-923458",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": [
+        "Presentation or demo may be required"
+      ]
+    },
+    "date_found": "2026-12-04",
+    "scored_at": "2026-12-04T14:22:47.206543",
+    "last_updated": "2026-12-04T14:22:47.206544",
+    "added_date": "2026-12-04",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-04T14:22:47.206547",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-6d7350201de1",
+    "rfp_title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
+    "issuing_entity": "Bristol City Council",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Bristol City Council is undertaking a soft market testing exercise in relation to a potential contract for Harbour infrastructure fabrication, repair and maintenance services. The purpose of this exercise is to understand supplier capability, market capacity, suitable commercial arrangements and whether the proposed scope and delivery requirements are realistic before the Council commences a formal procurement process.\r\nThe proposed requirement includes the repair, maintenance, supply and installation of Harbour Estate infrastructure, including waterside protection posts and railings, access handrails, vessel mooring equipment, signage, barriers, pontoon access gates and mechanical harbour equipment. It may also include bespoke design, fabrication and installation solutions in stainless steel, mild steel, aluminium and cast iron.\r\n",
+    "budget_eur": 175500,
+    "deadline": "",
+    "relevance_score": 46.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 60,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "unknown",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "a162b7ca-3c74-4118-aada-7d4144878665-923417",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-04",
+    "scored_at": "2026-12-04T14:22:47.207599",
+    "last_updated": "2026-12-04T14:22:47.207600",
+    "added_date": "2026-12-04",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-04T14:22:47.207603",
         "by": "scanner"
       }
     ],
