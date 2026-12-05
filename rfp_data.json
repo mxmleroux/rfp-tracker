@@ -6663,94 +6663,6 @@
     "pass_reason": "Deadline elapsed without action"
   },
   {
-    "id": "rfp-137facb1b58f",
-    "rfp_title": "Institutional Strengthening and Capability Development Plan for Disaster Risk Management in Khyber Pakhtunkhwa",
-    "issuing_entity": "DAI GLOBAL UK LTD",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "DAI Global UK is seeking a firm to prepare an Institutional Strengthening and Capability Development Plan for Disaster Risk Management (DRM) in Khyber Pakhtunkhwa (KP), Pakistan. The assignment is delivered under Building Resilience and Addressing Vulnerability to Emergencies - Institutional Strengthening (BRAVE-IS), a multi-year (2026-2029) technical assistance programme funded by the UK Foreign, Commonwealth & Development Office (FCDO). The contracting organisation is DAI Pakistan Pvt. Ltd.\r\n\r\nThe firm will work with the Relief, Rehabilitation and Settlement Department, Government of KP, and its attached agencies: the Provincial Disaster Management Authority (PDMA), Rescue 1122 and the Civil Defence Directorate. The work is in four stages:\r\n- Stage 1, Inception (weeks 1-2)\r\n- Stage 2, Diagnostic and validation (weeks 3-6): institutional, financial, HR and digital systems assessment\r\n- Stage 3, Recommendations and plans (weeks 7-12): a five-year Institutional Strengthening Plan for each of PDMA, Rescue 1122 and Civil Defence\r\n- Stage 4, Early implementation support (weeks 13-36): implementation-ready products, commissioned at BRAVE-IS's discretion on completion of Stage 3\r\n\r\nThe contract is fixed price, with payment linked to acceptance of agreed deliverables. Personnel will be based in Peshawar, with field visits to selected districts of KP. The firm must propose four Key Persons: a Team Lead (institutional strengthening), a Public Financial Management Expert, a Digital Systems and ERP Expert, and a DRM Expert. HR management and GIS expertise are also required.\r\n\r\nHow to apply\r\nThe full Request for Proposals (RFP) is attached to this notice. Submit one email to brave-is@dai.com with the subject \"BRAVE-IS-002 - Proposal - [Firm name]\", attaching two PDFs: (i) the technical submission, with CVs as an annex, and (ii) the financial proposal, with separate budgets for Stages 1-3 and Stage 4.\r\n\r\nClarification questions must be sent to brave-is@dai.com by 26 October 2026",
-    "budget_eur": null,
-    "deadline": "2026-11-04",
-    "relevance_score": 37.3,
-    "win_probability": "Low",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 50,
-    "timeline_score": 40.9,
-    "competitive_score": 70,
-    "strategic_value_score": 15.0,
-    "advisory_bonus": 3,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [
-      "Consulting-only RFP – no platform requirement detected. ClimateView may fit as sub-component."
-    ],
-    "score_confidence": "high",
-    "rfp_type": "consulting_only",
-    "deadline_status": "closing_soon",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "6e156deb-0b84-46e2-bae5-427ee3e1cf0c-918382",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": []
-    },
-    "date_found": "2026-10-20",
-    "scored_at": "2026-10-20T10:58:07.478257",
-    "last_updated": "2026-10-20T10:58:07.478259",
-    "added_date": "2026-10-20",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-20T10:58:07.478262",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
     "id": "rfp-397e37800934",
     "rfp_title": "FDIS - Newcastle-upon-Tyne Refurbishment to 7 properties - FY2026/27 - Amey North Region - North",
     "issuing_entity": "AMEY DEFENCE SERVICES LIMITED",
@@ -6925,94 +6837,6 @@
       }
     ],
     "pass_reason": ""
-  },
-  {
-    "id": "rfp-5e736db50455",
-    "rfp_title": "Transport of slabs",
-    "issuing_entity": "Ferrovial BAM Rail Systems",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "This opportunity supports the delivery of the HS2 programme and involves the transportation of precast concrete slab-track units from the PACADAR UK factory to multiple locations along the HS2 route. The requirement is for approximately 12,000 slabs, equating to around 2,400 HGV loads, making it a significant logistics package with a consistent volume of work.\r\n      \r\n      Suppliers will be required to provide suitable HGV transport capable of safely carrying five slab units per load while complying with all relevant transport, safety and load restraint regulations. Deliveries will be made to various locations along the HS2 corridor, with loading at the factory and offloading at site undertaken by others.\r\n      \r\n      Interested suppliers will be asked to demonstrate their transport capability, available fleet capacity and proposed delivery approach, together with competitive commercial rates. Further information on the scope, delivery requirements, indicative volumes and pricing structure is available within the attached documentation.",
-    "budget_eur": 117000,
-    "deadline": "2026-11-04",
-    "relevance_score": 43.8,
-    "win_probability": "Medium",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 100,
-    "timeline_score": 33.5,
-    "competitive_score": 70,
-    "strategic_value_score": 0.0,
-    "advisory_bonus": 0,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "medium",
-    "rfp_type": "unknown",
-    "deadline_status": "closing_soon",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "802f333b-366a-4334-bc91-f31f6238d7f9-918707",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": [
-        "Presentation or demo may be required"
-      ]
-    },
-    "date_found": "2026-10-22",
-    "scored_at": "2026-10-22T11:13:20.541756",
-    "last_updated": "2026-10-22T11:13:20.541757",
-    "added_date": "2026-10-22",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-22T11:13:20.541760",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-95c2d45b0bde",
@@ -8937,7 +8761,7 @@
     "scored_at": "2026-11-06T13:47:23.831648",
     "last_updated": "2026-11-06T13:47:23.831649",
     "added_date": "2026-11-06",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -8946,7 +8770,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-43007c9a7d48",
@@ -11576,7 +11400,7 @@
     "scored_at": "2026-11-23T17:28:42.786628",
     "last_updated": "2026-11-25",
     "added_date": "2026-11-23",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -11585,7 +11409,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-5e89c4a20940",
@@ -12200,7 +12024,7 @@
     "description": "FBJV is seeking an agency / survey companies to provide engineering surveyors and topographical surveyors to support a major UK high-speed rail infrastructure project.\r\n      \r\n      Required roles include:\r\n      \r\n      \r\n      \r\n      Senior Engineering Control Surveyor\r\n      Engineering Control Surveyor\r\n      Senior Topographical Surveyor\r\n      Topographical Surveyor\r\n      Senior Engineering Surveyor\r\n      Engineering Surveyor\r\n      Assistant Surveyors\r\n      \r\n      \r\n      This opportunity involves the provision of suitably qualified personnel to support the delivery of the designed survey control network for approx. 40km, which forms the first in type area / accelerated design. The Topographical Engineering Survey Baseline.   \r\n      Surveying activities pertaining to the delivery of a survey control network through tunnels, viaducts and open route to an accuracy of to the required HS2 accuracies for Track. \r\n      Surveying activities pursuant to the production of the as-built data and models through tunnels, viaducts and open route to an accuracy of to the required HS2 accuracies for Track.\r\n      Companies / Agencies should demonstrate experience supplying Specialist Engineering Surveying Personnel for complex infrastructure projects and be capable of providing personnel with relevant technical expertise and industry knowledge.",
     "budget_eur": 2925000,
     "deadline": "2026-12-18",
-    "relevance_score": 39.2,
+    "relevance_score": 38.8,
     "win_probability": "Low",
     "feature_alignment_score": 0.0,
     "geographic_fit_score": 100,
@@ -12268,7 +12092,7 @@
     },
     "date_found": "2026-12-04",
     "scored_at": "2026-12-04T14:22:47.206543",
-    "last_updated": "2026-12-04T14:22:47.206544",
+    "last_updated": "2026-12-05",
     "added_date": "2026-12-04",
     "status": "New",
     "notes": "",
@@ -12362,6 +12186,92 @@
       {
         "status": "New",
         "date": "2026-12-04T14:22:47.207603",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-05a489abd0a4",
+    "rfp_title": "GB-Middlesbrough: PR, Comms, Media and Public Affairs",
+    "issuing_entity": "Teesside University",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Teesside University is seeking to appoint an experienced strategic communications agency to provide integrated public relations, reputation management, executive profile raising, media training and crisis communications support. \r\n      \r\n      The successful agency will act as a strategic partner to the University's Communications Directorate, supporting the delivery of institutional priorities, strengthening national reputation, supporting stakeholder confidence, increasing visibility of research and innovation, and enhancing the profile of the University and its senior leaders across key audiences. \r\n      \r\n      The University seeks a proactive agency capable of combining strategic advice with excellent delivery and measurable impact.\r\n\r\nAdditional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any selection of tenderers will be based solely on the criteria set out for the procurement.",
+    "budget_eur": 585000,
+    "deadline": "2027-01-08",
+    "relevance_score": 50.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 3,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "98f10fc8-603a-4e79-a08b-1a9c7fd2fdb7-923546",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-05",
+    "scored_at": "2026-12-05T15:14:54.609829",
+    "last_updated": "2026-12-05T15:14:54.609830",
+    "added_date": "2026-12-05",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-05T15:14:54.609833",
         "by": "scanner"
       }
     ],
