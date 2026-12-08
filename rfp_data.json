@@ -12100,5 +12100,93 @@
       }
     ],
     "pass_reason": ""
+  },
+  {
+    "id": "rfp-be59bacfd7a5",
+    "rfp_title": "Energy System Readiness for Targeted Electric Mobility Pilots in  Cambodia",
+    "issuing_entity": "PALLADIUM INTERNATIONAL LIMITED",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "The UK Government's Partnering for Accelerated Climate Transitions (UK PACT) programme is inviting proposals from qualified suppliers for the services detailed in the RfQ.\r\n\r\nCambodia is advancing its clean energy and electric vehicle (EV) agenda, yet the electricity system implications of transport electrification remain largely unassessed. Two transport segments present significant opportunities due to their predictable, location-based operations and concentrated energy demand: inland waterway transport, including ferries, river-port freight and Phnom Penh Autonomous Port-linked activities (approximately 500 vessels), and garment worker transport, which serves more than 1.1 million workers, around 75% of whom are women, through a fleet of over 3,000 diesel-powered vehicles.\r\n\r\nElectrification through shore power, electric or hybrid vessels, and electric worker transport could reduce diesel consumption, strengthen energy security and lower emissions. However, the Ministry of Mines and Energy (MME) and Electricité du Cambodge (EDC) currently lack the evidence needed to identify where electrification is technically feasible, grid-compatible and commercially viable. Without targeted assessment and power system analysis, Cambodia risks missing cost-effective opportunities or investing in poorly designed pilot projects.\r\n\r\nThe project objective is to enable the Ministry of Mines and Energy and Electricite du Cambodge to identify, prioritise and advance technically feasible, grid-compatible and commercially viable low emission electrification opportunities in inland waterway transport and garment-sector worker transport through site-specific analysis, an investment-readiness roadmap and one or two pre feasibility pilot concepts.  \r\n\r\nInterested suppliers are encouraged to review the RfQ documentation and submit your proposal in accordance with the instructions above by the Close Date and Time to the following email address: targetedfund@ukpact.co.uk",
+    "budget_eur": 234000,
+    "deadline": "2027-01-11",
+    "relevance_score": 50.8,
+    "win_probability": "Medium",
+    "feature_alignment_score": 1.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 1,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": [
+          "roadmap"
+        ]
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "high",
+    "rfp_type": "unknown",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "1b14c0a6-4322-4070-94fc-e585ed08e9d9-923928",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-08",
+    "scored_at": "2026-12-08T17:43:03.485429",
+    "last_updated": "2026-12-08T17:43:03.485431",
+    "added_date": "2026-12-08",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-08T17:43:03.485436",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
   }
 ]
