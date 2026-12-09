@@ -12188,5 +12188,181 @@
       }
     ],
     "pass_reason": ""
+  },
+  {
+    "id": "rfp-e681e4e843a9",
+    "rfp_title": "Specialised Military Containers",
+    "issuing_entity": "UNITE PROCUREMENT UK LIMITED",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the Specialised Military Containers \r\n\r\nThe procurement covers; \r\n\r\n•\tSupply of specialised military containers, including standard and bespoke configurations for the storage, transport and deployment of equipment and materiel. \r\n\r\n•\tModification and fit-out services, such as internal racking, climate control, power and lighting, security fittings and access arrangements, to meet specific operational requirements. \r\n\r\n•\tMaintenance, inspection, repair and refurbishment services to keep containers serviceable throughout their operational life. \r\n\r\n•\tDelivery, positioning and associated logistics support for containers across UK Ministry of Defence sites and associated organisations. \r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\nThe Unite Procurement Platform \r\n(Unite | Simplify indirect procurement with our smarter platform) offers a compliant route to market for UK Public Sector organisations to manage low-value, high-volume procurement. \r\n \r\nHow to Apply \r\nInterested suppliers should register their interest by contacting Unite Procurement UK Limited and provide details of their product range, modification capabilities, and maintenance services. Further information on the onboarding process for the Unite Procurement Platform will be provided upon expression of interest and can also be found at the link attached. \r\n \r\nUnite Procurement UK Limited does not intend to appoint a sole supplier for this requirement. Instead, multiple suppliers may be onboarded to the Unite Procurement Platform to ensure a diverse and competitive supply base, supporting flexibility and choice for the Ministry of Defence and associated organisations. \r\n \r\nSuppliers are encouraged to express their interest by the stated closing date to ensure early consideration. However, applications to join the Unite Procurement Platform will be welcome at any time beyon",
+    "budget_eur": 2925000,
+    "deadline": "2027-01-11",
+    "relevance_score": 53.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 3,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "high",
+    "rfp_type": "platform",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "438a378b-71b0-4dc7-869f-8306aa085229-924124",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-09",
+    "scored_at": "2026-12-09T20:00:10.286211",
+    "last_updated": "2026-12-09T20:00:10.286212",
+    "added_date": "2026-12-09",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-09T20:00:10.286216",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-f21d37d2c760",
+    "rfp_title": "P87- Project Fusion: Assessment Platforms",
+    "issuing_entity": "NCFE",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK.\r\nWe are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and assessment services, particularly in response to ongoing qualification reform.\r\nAs part of this programme, we are seeking potential suppliers of specialist technology solutions and associated services to support our core awarding and assessment activities.\r\nOur areas of interest include, but are not limited to:\r\n\r\n- Assessment authoring and content management\r\n- Online assessment delivery and associated services\r\n- Assessment marking and results processing\r\n- Qualification and assessment administration\r\n- Customer engagement, marketing and related services\r\n- Supporting technology, integration and data management capabilities\r\nWe recognise that suppliers may specialise in particular areas and do not expect all respondents to provide solutions covering the full scope.\r\nProcurement approach\r\nWe are initially conducting a Request for Information (RFI) to understand potential supplier solutions, capabilities and delivery approaches.\r\nFollowing review of RFI responses, we may shortlist suppliers for participation in subsequent procurement stages, including a formal competitive tender process. Suppliers will be assessed on their ability to meet our requirements and the suitability of their proposed solutions.\r\nHow to respond\r\nInterested suppliers should review the accompanying RFI documentation, which provides further background, requirements, response instructions and submission deadlines.\r\nParticipation in the RFI does not guarantee an invitation to subsequent procurement stages.",
+    "budget_eur": null,
+    "deadline": "2027-01-08",
+    "relevance_score": 45.9,
+    "win_probability": "Medium",
+    "feature_alignment_score": 1.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 50,
+    "timeline_score": 96.3,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 1,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": [
+          "data management"
+        ]
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "platform",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "8b81adf1-6112-401f-b571-dd778b0854b7-924084",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": [
+        "Pre-qualification or shortlisting step"
+      ]
+    },
+    "date_found": "2026-12-09",
+    "scored_at": "2026-12-09T20:00:10.287357",
+    "last_updated": "2026-12-09T20:00:10.287358",
+    "added_date": "2026-12-09",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-09T20:00:10.287362",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
   }
 ]
