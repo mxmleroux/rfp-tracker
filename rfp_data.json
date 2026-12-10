@@ -6749,94 +6749,6 @@
     "pass_reason": "Deadline elapsed without action"
   },
   {
-    "id": "rfp-ad44260c550d",
-    "rfp_title": "Framework for Call-down Technical Assistance - Engineering and Climate-Resilient Infrastructure Advisory Services (BRAVE-IS)",
-    "issuing_entity": "DAI GLOBAL UK LTD",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "DAI Global UK is seeking proposals from firms or consortia to provide engineering and climate-resilient infrastructure advisory services to the Building Resilience and Addressing Vulnerability to Emergencies - Institutional Strengthening (BRAVE-IS) programme in Pakistan. BRAVE-IS is a multi-year (2026-2029) technical assistance programme funded by the UK Foreign, Commonwealth & Development Office (FCDO).\r\n\r\nBackground\r\nPakistan's infrastructure is highly exposed to floods, extreme heat, drought, landslides and earthquakes. Government has introduced climate and disaster risk requirements into public investment planning, but institutions need specialist engineering support to apply them in how infrastructure is planned, designed, appraised and maintained.\r\n\r\nScope\r\nBRAVE-IS will appoint a firm or consortium under a Time and Materials call-down framework, from which it can mobilise engineering experts and, where needed, complete delivery teams. Work will be commissioned through individual task requests. Expertise is required in: climate-resilient infrastructure engineering and design; hydrology, hydraulics and flood-risk engineering; water resources, irrigation and drainage; infrastructure planning, appraisal and risk assessment; geospatial, digital and engineering software; and engineering institutional strengthening and capacity development. Support must strengthen, not substitute for, government capacity.\r\n\r\nEligibility\r\nApplicants must be legally registered in Pakistan and hold valid Pakistan Engineering Council (PEC) registration as a consulting engineering firm. Consortia of up to four members are welcome, led by a single lead member. Personnel will work in Islamabad, Lahore, Karachi, Peshawar and Gilgit, with travel elsewhere in Pakistan as required, and rates are sought for locally based personnel.\r\n\r\nContract\r\nThe initial period runs from date of award to 31 March 2027, extendable subject to programme requirements, performance and FCDO approval. Contracts will",
-    "budget_eur": null,
-    "deadline": "2026-11-09",
-    "relevance_score": 48.6,
-    "win_probability": "Medium",
-    "feature_alignment_score": 3.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 50,
-    "timeline_score": 44.6,
-    "competitive_score": 70,
-    "strategic_value_score": 15.0,
-    "advisory_bonus": 9,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 3,
-        "max": 15,
-        "strong_matches": [
-          "investment plan"
-        ],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "high",
-    "rfp_type": "consulting_with_platform",
-    "deadline_status": "urgent",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "7616d874-383e-479e-ab24-d97c0a2ce48f-919061",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": []
-    },
-    "date_found": "2026-10-24",
-    "scored_at": "2026-10-24T10:21:09.535723",
-    "last_updated": "2026-11-02",
-    "added_date": "2026-10-24",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-24T10:21:09.535729",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
     "id": "rfp-ada9246ef31f",
     "rfp_title": "Oakengates Carnival and Parade - Organisation and Delivery",
     "issuing_entity": "Oakengates Town Council",
@@ -11742,7 +11654,7 @@
     "scored_at": "2026-12-03T06:19:40.964688",
     "last_updated": "2026-12-03T06:19:40.964689",
     "added_date": "2026-12-03",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -11751,7 +11663,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-981e867e329f",
@@ -12360,6 +12272,94 @@
       {
         "status": "New",
         "date": "2026-12-09T20:00:10.287362",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-1c2d361265c3",
+    "rfp_title": "CA18812 - Customer Relationship Management Platform (CRM)",
+    "issuing_entity": "Bedford College",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "This further competition is being carried out to appoint a suitably experienced supplier to design, implement and support a Customer Relationship Management Platform (CRM) for The Bedford College Group. The solution must provide a secure, governed and scalable foundation for improved relationship management and engagement of external customers, our prospective learners, current learners, employers, stakeholders and partners.\r\n\r\nThe Group currently operates several disconnected processes and systems across marketing, customer contact, admissions, employer engagement, apprenticeship, work experience onboarding and stakeholder management. The absence of a single enterprise CRM platform has resulted in fragmented data, duplicated effort, limited automation and reduced visibility across the external stakeholder cycle (e.g. employer, community lifecycle).\r\n\r\nThe Group seeks to appoint a software provider to deliver a modern CRM solution that will provide all the following (if your system is unable to provide all the functions, what is your recommended solution or workaround):  If the software provider needs to work with an implementation partner to provide the software and service, it is critical to outline which supplier is taking the lead and overall accountability for the successful implementation and execution of all project deliverables.   Costs for each element must be split in the Tender.  \r\n\r\n• Single customer view for external engagement\r\n• End-to-end learner journey management (for purposes of communication not the ILR function, student tracking and training)\r\n• Employer engagement management\r\n• Employer onboarding capability (Apprenticeships and WEX)\r\n• Stakeholder relationship management\r\n• Marketing automation\r\n• Customer service functionality\r\n• Reporting and analytics\r\n• AI-enabled enquiry management\r\n• Enterprise workflow automation\r\n\r\nThe successful supplier will be expected to provide software, implementation services, integration services, data migratio",
+    "budget_eur": 936000,
+    "deadline": "2027-01-11",
+    "relevance_score": 56.8,
+    "win_probability": "Medium",
+    "feature_alignment_score": 1.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 6,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 1,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": [
+          "reporting"
+        ]
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "high",
+    "rfp_type": "platform",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "f18b1587-68e6-48b6-9c24-113073c5e97c-924233",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-10",
+    "scored_at": "2026-12-10T21:59:11.627595",
+    "last_updated": "2026-12-10T21:59:11.627598",
+    "added_date": "2026-12-10",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-10T21:59:11.627607",
         "by": "scanner"
       }
     ],
