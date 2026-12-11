@@ -12364,5 +12364,93 @@
       }
     ],
     "pass_reason": ""
+  },
+  {
+    "id": "rfp-2436adbe89d0",
+    "rfp_title": "Tactical Technology Programme Capability",
+    "issuing_entity": "GOVERNMENT PROPERTY AGENCY",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "A short-term tactical technology delivery partner contract procured on a Time and Materials, Task-Order basis to provide specialist technical support, project management, and product delivery resources across seven in-flight GPA workstreams.",
+    "budget_eur": 5850000,
+    "deadline": "2026-12-18",
+    "relevance_score": 42.0,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 15,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 3,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [
+      "Low confidence: score based on brief text only. Full document may score differently."
+    ],
+    "score_confidence": "low",
+    "rfp_type": "unknown",
+    "deadline_status": "urgent",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "0faab656-82c2-42fa-911e-fb79e1d22fe7-924445",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-11",
+    "scored_at": "2026-12-11T22:55:16.434928",
+    "last_updated": "2026-12-11T22:55:16.434929",
+    "added_date": "2026-12-11",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-11T22:55:16.434933",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
   }
 ]
