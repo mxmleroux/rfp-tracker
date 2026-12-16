@@ -10078,7 +10078,7 @@
     "scored_at": "2026-11-17T15:32:24.436951",
     "last_updated": "2026-11-17T15:32:24.436952",
     "added_date": "2026-11-17",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -10087,7 +10087,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-78d31ebfc7e1",
