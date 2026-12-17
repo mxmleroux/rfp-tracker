@@ -12184,5 +12184,93 @@
       }
     ],
     "pass_reason": ""
+  },
+  {
+    "id": "rfp-dc6125d20873",
+    "rfp_title": "VCSO & Specialist SME Contracts Framework",
+    "issuing_entity": "NHS Essex Integrated Care Board",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseudo Dynamic Purchasing System PDPS). The overarching contract period of this Framework Agreement is from the 01/04/2024 - 31/03/2028 (a total of 4-years), with this Tranche 3 (the re-opening of the framework) period from the 01/04/2027 - 31/03/2028. The Framework will re-open on annual basis, as outlined in the tender documentation.\r\n\r\nThe procurement documents are available for unrestricted and full direct access, free of charge, at https://atamis-1928.my.site.com/s/Welcome\r\nContract Ref: C498991\r\n\r\nThe key objectives of this Framework Agreement (FA) are to:\r\n- Establish a compliant contracting mechanism to allow the Authority to quickly source appropriate, suitable, capable providers to deliver place-based services.\r\n- To establish an Approved Provider List of providers who have met and continue to meet the Authoritys minimum selection criteria over the term of the FA.\r\n-To establish a transparent Call-Off and Award Procedure that can be adapted to the individual requirements of each Call-Off contract whereby the Authority can effectively narrow the pool of eligible providers from the Approved Provider List to those most appropriate and capable to be Invited to Tender based on pre-published Categories.\r\nThe scope of services is a range of purpose led, place-based, supplementary community services that are uniquely suited to the Voluntary sector and small-to-medium-enterprises (SMEs). The framework aims to enable NHS Essex ICB to develop a process that will support the community and voluntary organisations of any size to have a governance process in place to support with future commissioning and best utilise funding as it is available. The framework aims to enable Commissioners to best distribute funding ",
+    "budget_eur": 5850000,
+    "deadline": "2027-01-15",
+    "relevance_score": 50.8,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 92.6,
+    "competitive_score": 70,
+    "strategic_value_score": 27.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "high",
+    "rfp_type": "unknown",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "4181775c-b335-47f7-b6b4-5f32b0155f13-924872",
+    "procurement_process": {
+      "type": "Restricted Procedure",
+      "rounds": "Two stages",
+      "details": [
+        "Stage 1: Pre-qualification; Stage 2: Invited tender"
+      ]
+    },
+    "date_found": "2026-12-17",
+    "scored_at": "2026-12-17T12:26:34.003627",
+    "last_updated": "2026-12-17T12:26:34.003628",
+    "added_date": "2026-12-17",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-17T12:26:34.003631",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
   }
 ]
