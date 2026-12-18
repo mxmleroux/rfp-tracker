@@ -10430,7 +10430,7 @@
     "scored_at": "2026-11-19T15:17:59.820385",
     "last_updated": "2026-11-19T15:17:59.820386",
     "added_date": "2026-11-19",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -10439,7 +10439,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-48e83d89e66e",
@@ -12268,6 +12268,180 @@
       {
         "status": "New",
         "date": "2026-12-17T12:26:34.003631",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-ffea03b4083f",
+    "rfp_title": "Avonmouth catering service",
+    "issuing_entity": "Sizewell C Limited",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "The Contractor shall be responsible for the provision, management and operation of a fully managed catering service, including, the provision of suitably qualified and trained personnel, procurement of food and consumables, food preparation, cooking and service, administration of cashless or other agreed payment systems, operational cleaning, servicing and maintenance of all equipment plus providing all compliance records.\r\n      The Contractor shall ensure that the catering service has sufficient resources, staffing and operational capacity to accommodate and effectively cater for up to 400 personnel during periods of peak site occupancy, whilst maintaining the required standards of food quality, hygiene, safety and service delivery.  The contract shall run from June 2027 to January 2031. The project may continue beyond that date.",
+    "budget_eur": 1170000,
+    "deadline": "2027-01-08",
+    "relevance_score": 43.8,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 63.0,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "closing_soon",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "02b72d36-cf38-45b0-a596-c7c5f3a50566-925033",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-18",
+    "scored_at": "2026-12-18T12:01:06.570762",
+    "last_updated": "2026-12-18T12:01:06.570763",
+    "added_date": "2026-12-18",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-18T12:01:06.570765",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-98ae13644abd",
+    "rfp_title": "Nature Investment Vehicle: Outline Business Plan and Delivery Framework",
+    "issuing_entity": "ENTERPRISE CHESHIRE AND WARRINGTON",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Nature is key infrastructure for growth, providing not just a public good in its own right but supporting vital ecosystem services, supporting the water cycle, air quality, passive cooling, and agriculture amongst others. There are significant economic costs associated with nature degradation, including more frequent flood and drought events, and significant economic benefits that can be realised as a co-benefit to nature restoration. \r\n\r\nRecent work undertaken across the sub-region has identified significant local opportunities to utilise nature and environmental investment as a mechanism for delivering multiple outcomes simultaneously. These include our recent Local Nature Recovery Strategy, the recent Weaver-Gowy feasibility study, and our ongoing work on water planning - alongside the significant work by partners at a wide range of organisations Cheshire Wildlife Trust, the Mersey Forest, United Utilities, and the Environment Agency. The result is a patchwork of emerging and established landscape-scale propositions and schemes across Cheshire and Warrington that could be delivered to deliver nature-enabled local growth that is of benefit to local communities. \r\n\r\nEnterprise Cheshire and Warrington has been awarded funding by the Cheshire and Warrington Combined Authority (CWCA), with match funding from our Cheshire and Warrington (C&W) Local Nature Recovery Strategy (LNRS) team, to  develop the Business Plan for a Cheshire and Warrington Nature Investment Vehicle (NIV). This will test and develop the market structure which best aggregates existing and incoming nature funding streams to drive place-based investments that support green and blue infrastructure development and delivery. This is complementary to our ongoing work to deliver an Outline Water Plan, and support for our new Cheshire and Warrington Future Farming group - building on existing evidence and programmes to provide a pathway to sustained delivery.\r\n\r\nThe successful Consultancy team bidding for t",
+    "budget_eur": 93600,
+    "deadline": "2027-01-14",
+    "relevance_score": 44.0,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 85.2,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [
+      "Consulting-only RFP – no platform requirement detected. ClimateView may fit as sub-component."
+    ],
+    "score_confidence": "high",
+    "rfp_type": "consulting_only",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "e6353382-1083-4d68-9ab2-1a3bde1a0d60-925013",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-18",
+    "scored_at": "2026-12-18T12:01:06.571937",
+    "last_updated": "2026-12-18T12:01:06.571938",
+    "added_date": "2026-12-18",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-18T12:01:06.571940",
         "by": "scanner"
       }
     ],
