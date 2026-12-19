@@ -10342,7 +10342,7 @@
     "scored_at": "2026-11-19T15:17:59.819878",
     "last_updated": "2026-11-19T15:17:59.819880",
     "added_date": "2026-11-19",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -10351,7 +10351,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-1334623b4dfe",
@@ -11302,7 +11302,7 @@
     "scored_at": "2026-12-04T14:22:47.206543",
     "last_updated": "2026-12-06",
     "added_date": "2026-12-04",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -11311,7 +11311,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-6d7350201de1",
@@ -12000,7 +12000,7 @@
     "scored_at": "2026-12-11T22:55:16.434928",
     "last_updated": "2026-12-11T22:55:16.434929",
     "added_date": "2026-12-11",
-    "status": "New",
+    "status": "Passed",
     "notes": "",
     "status_history": [
       {
@@ -12009,7 +12009,7 @@
         "by": "scanner"
       }
     ],
-    "pass_reason": ""
+    "pass_reason": "Deadline elapsed without action"
   },
   {
     "id": "rfp-caa4719aab35",
@@ -12442,6 +12442,92 @@
       {
         "status": "New",
         "date": "2026-12-18T12:01:06.571940",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-5a9cbb3b992c",
+    "rfp_title": "M6 Lune Gorge - Lawtland Structural Investigation Works (SI)",
+    "issuing_entity": "KIER TRANSPORTATION LIMITED",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Kier Transportation require a subcontractor to undertake the Structural investigation and concrete testing works are required at Lawtland House Viaduct.\r\n\r\nThe works involve the investigation of three reinforced concrete central reserve pier columns to inform the structural assessment, concrete repair design and proposed pier encapsulation.\r\n\r\nThe scope includes close visual examinations, delamination surveys, half-cell potential testing, cover meter surveys, resistivity testing, chloride and carbonation testing, cement content sampling, concrete breakouts, bearing shelf inspections and reinstatement works.\r\n\r\nWe will use the Build UK Common Assessment Criteria (CAS) to ensure a consistent minimum business competence. If your company possesses necessary qualifications and is interested in bidding for this project, please email Infrastructure.procurement@kier.co.uk with your company's portfolio, relevant experience, and references for further evaluation.",
+    "budget_eur": 35100,
+    "deadline": "2027-01-08",
+    "relevance_score": 46.4,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 59.3,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "closing_soon",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "473ccf73-27d8-4c38-a461-9caf44ebffc3-925107",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-19",
+    "scored_at": "2026-12-19T11:31:35.011656",
+    "last_updated": "2026-12-19T11:31:35.011658",
+    "added_date": "2026-12-19",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-19T11:31:35.011661",
         "by": "scanner"
       }
     ],
