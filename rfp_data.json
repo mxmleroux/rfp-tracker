@@ -12451,10 +12451,10 @@
     "issuing_entity": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
     "country": "GB",
     "market": "UK + Ireland",
-    "description": "Nature Towns and Cities is a growing coalition united by a shared mission to create greener, healthier and thriving towns and cities, where everyone has access to nature close to home.\r\n\r\nTogether with The Crown Estate, we are commissioning a study to explore the economic value of investing in urban nature-based interventions, and how these could help prevent future costs, generate savings and deliver wider benefits for people, places and public services.\r\n\r\nWe are looking for a contractor or research team with expertise in economic appraisal and valuation to assess how interventions, from rain gardens and increased tree canopy cover to ecotherapy and urban green spaces, could support the Government's prevention agenda in England.\r\n\r\nThe study will draw primarily on existing research, published economic valuations and available data, with new economic calculations where appropriate. It will consider benefits across health and wellbeing, climate resilience, education, environmental quality, employment and productivity.\r\n\r\nThe commission will focus on three key questions:\r\n• What are the economic costs of insufficient investment in urban nature-based prevention?\r\n• What preventative economic benefits could urban nature-based interventions deliver?\r\n• Who bears the costs of these interventions, and who benefits from the resulting savings and wider economic value?\r\n\r\nThe analysis should distinguish between cashable savings, non-cashable savings and wider economic and wellbeing benefits, while clearly acknowledging the strength and limitations of the available evidence.\r\n\r\nBidders may propose the use of case studies where these would add value to the analysis, including drawing on examples available through Nature Towns and Cities.\r\n\r\nThe findings will help strengthen the case for investment in urban nature and inform future policy, public-sector decision-making and funding priorities.\r\n\r\nKey details:\r\n• Budget: Up to £30,000 excluding VAT.\r\n• Scope: Economic assessment ",
+    "description": "UPDATE: Tender Clarifications and FAQs (22 December 2026)\r\nPlease see the attached FAQ document for responses to questions received from prospective bidders. We will update this document as further clarifications become available.\r\n\r\nNature Towns and Cities is a growing coalition united by a shared mission to create greener, healthier and thriving towns and cities, where everyone has access to nature close to home.\r\n\r\nTogether with The Crown Estate, we are commissioning a study to explore the economic value of investing in urban nature-based interventions, and how these could help prevent future costs, generate savings and deliver wider benefits for people, places and public services.\r\n\r\nWe are looking for a contractor or research team with expertise in economic appraisal and valuation to assess how interventions, from rain gardens and increased tree canopy cover to ecotherapy and urban green spaces, could support the Government's prevention agenda in England.\r\n\r\nThe study will draw primarily on existing research, published economic valuations and available data, with new economic calculations where appropriate. It will consider benefits across health and wellbeing, climate resilience, education, environmental quality, employment and productivity.\r\n\r\nThe commission will focus on three key questions:\r\n• What are the economic costs of insufficient investment in urban nature-based prevention?\r\n• What preventative economic benefits could urban nature-based interventions deliver?\r\n• Who bears the costs of these interventions, and who benefits from the resulting savings and wider economic value?\r\n\r\nThe analysis should distinguish between cashable savings, non-cashable savings and wider economic and wellbeing benefits, while clearly acknowledging the strength and limitations of the available evidence.\r\n\r\nBidders may propose the use of case studies where these would add value to the analysis, including drawing on examples available through Nature Towns and Cities.\r\n\r\nThe fi",
     "budget_eur": 35100,
     "deadline": "2027-01-15",
-    "relevance_score": 46.3,
+    "relevance_score": 45.9,
     "win_probability": "Medium",
     "feature_alignment_score": 0.0,
     "geographic_fit_score": 100,
@@ -12520,7 +12520,7 @@
     },
     "date_found": "2026-12-21",
     "scored_at": "2026-12-21T14:21:01.091241",
-    "last_updated": "2026-12-21T14:21:01.091242",
+    "last_updated": "2026-12-22",
     "added_date": "2026-12-21",
     "status": "New",
     "notes": "",
@@ -12528,6 +12528,180 @@
       {
         "status": "New",
         "date": "2026-12-21T14:21:01.091247",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-7b0be2fd2583",
+    "rfp_title": "DHSC: Fin: Interim Finance Capability Lead",
+    "issuing_entity": "Department of Health and Social Care",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "Contingent labour - Interim Finance Capability Lead",
+    "budget_eur": 118755,
+    "deadline": "2027-01-03",
+    "relevance_score": 43.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 100,
+    "timeline_score": 29.8,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [
+      "Low confidence: score based on brief text only. Full document may score differently."
+    ],
+    "score_confidence": "low",
+    "rfp_type": "unknown",
+    "deadline_status": "closing_soon",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "f86bbf00-a74b-4aa2-9066-c905ea636312-925407",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-22",
+    "scored_at": "2026-12-22T13:32:28.072893",
+    "last_updated": "2026-12-22T13:32:28.072894",
+    "added_date": "2026-12-22",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-22T13:32:28.072898",
+        "by": "scanner"
+      }
+    ],
+    "pass_reason": ""
+  },
+  {
+    "id": "rfp-822c289e5afc",
+    "rfp_title": "CA18870 - WHC - Hemel Hempstead - Plot A including landscaping works",
+    "issuing_entity": "West Herts College",
+    "country": "GB",
+    "market": "UK + Ireland",
+    "description": "West Herts College is redeveloping its Hemel Hempstead campus on Marlowes, Hertfordshire. Phase 1 was completed in May 2017, providing new teaching accommodation, breakout spaces and a refectory.  Plot A will deliver a new Engineering and Construction Centre to support the delivery and growth of the\r\nCollege's construction and engineering curriculum.  \r\n\r\nThe proposal comprises a new two-storey Engineering and Construction Centre with specialist practical teaching facilities, classrooms and associated support accommodation. The design information issued at the SSQ stage was based on the consented scheme. The Employer has instructed its design team to further develop the design to increase the overall building footprint and educational space provision,\r\nincluding a proposed two-storey extension to the north, increased workshop apacity and reconfigured teaching and support accommodation. Tenderers shall base all commercial, programme and qualitative responses on the revised RIBA Stage 3 design and Employer's Requirements formally issued at the ITT stage.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18870.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18870 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+    "budget_eur": 16380000,
+    "deadline": "2027-02-03",
+    "relevance_score": 47.5,
+    "win_probability": "Medium",
+    "feature_alignment_score": 0.0,
+    "geographic_fit_score": 100,
+    "budget_fit_score": 80,
+    "timeline_score": 100,
+    "competitive_score": 70,
+    "strategic_value_score": 0.0,
+    "advisory_bonus": 0,
+    "feature_breakdown": {
+      "ghg_inventory": {
+        "score": 0,
+        "max": 20,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "modeling_scenarios": {
+        "score": 0,
+        "max": 25,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "financial_economic": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "action_management": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "monitoring_tracking": {
+        "score": 0,
+        "max": 15,
+        "strong_matches": [],
+        "moderate_matches": []
+      },
+      "collaboration_visualization": {
+        "score": 0,
+        "max": 10,
+        "strong_matches": [],
+        "moderate_matches": []
+      }
+    },
+    "competitor_signals": [],
+    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
+    "positive_signals": [],
+    "edge_case_flags": [],
+    "score_confidence": "medium",
+    "rfp_type": "unknown",
+    "deadline_status": "open",
+    "scoring_config_version": "1.0",
+    "source_portal": "Contracts Finder (UK)",
+    "source_url": "7dce1bb4-61ed-4c7b-a6e5-d5f5593573a6-925386",
+    "procurement_process": {
+      "type": "Standard",
+      "rounds": "Single submission",
+      "details": []
+    },
+    "date_found": "2026-12-22",
+    "scored_at": "2026-12-22T13:32:28.073911",
+    "last_updated": "2026-12-22T13:32:28.073912",
+    "added_date": "2026-12-22",
+    "status": "New",
+    "notes": "",
+    "status_history": [
+      {
+        "status": "New",
+        "date": "2026-12-22T13:32:28.073915",
         "by": "scanner"
       }
     ],
