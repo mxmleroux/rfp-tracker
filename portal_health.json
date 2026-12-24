@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T13:11:17.402458",
+  "last_updated": "2026-12-24T13:19:43.705389",
   "portals": {
     "ungm": {
       "status": "unhealthy",
@@ -100,7 +100,7 @@
     "uk": {
       "status": "healthy",
       "consecutive_zeros": 0,
-      "last_success": "2026-12-23T13:11:17.355431",
+      "last_success": "2026-12-24T13:19:43.649322",
       "last_error": null,
       "last_run_count": 1,
       "total_runs_checked": 15
