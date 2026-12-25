@@ -6663,94 +6663,6 @@
     "pass_reason": "Deadline elapsed without action"
   },
   {
-    "id": "rfp-ada9246ef31f",
-    "rfp_title": "Oakengates Carnival and Parade - Organisation and Delivery",
-    "issuing_entity": "Oakengates Town Council",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "Oakengates Town Council is looking to appoint a qualified and experienced event management company to organise and deliver a carnival and parade in Oakengates, Telford in the Summer of 2027 (date to be agreed). \r\n\r\nUnder the direction of the Council, the successful bidder will be responsible, for the following:\r\n•\tEvent Planning and Coordination: develop a comprehensive plan for the carnival, including timelines, logistics, and contingency plans.\r\n•\tEntertainment and Activities: arrange for a diverse range of entertainment options, including live performances, games, and interactive activities.\r\n•\tVendor Management: coordinate with food and merchandise vendors to ensure a wide variety of offerings.\r\n•\tMarketing and Promotion: develop and execute a marketing strategy to promote the event and attract attendees.\r\n•\tHealth and Safety: ensure all health and safety regulations are met, including crowd control, first aid, and emergency procedures.\r\n•\tIncome Generation - identify potential income generating opportunities to support the cost of the event.\r\n•\tPost-Event Evaluation: provide a detailed report on the event's success, including attendance figures, feedback and recommendations for future events.\r\n \r\nInterested companies are required to submit the following:\r\n•\tCompany Profile: a brief overview of the company, including relevant experience and qualifications.\r\n•\tProposed Plan: a detailed proposal outlining the approach to organising and delivering the carnival and parade.\r\n•\tBudget: a comprehensive budget breakdown, including all anticipated costs.\r\n•\tInsurance:  evidence of public liability\r\n•\tReferences: contact information for at least two previous clients who can attest to the company's capabilities.\r\n\r\nLate submissions will not be considered and Oakengates Town Council reserves the right to accept or reject any or all bids.\r\nAll costs incurred in the preparation of the bid are the responsibility of the bidding company.\r\nProspective contractors must not contact",
-    "budget_eur": 1,
-    "deadline": "2026-11-24",
-    "relevance_score": 36.2,
-    "win_probability": "Low",
-    "feature_alignment_score": 1.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 10,
-    "timeline_score": 88.9,
-    "competitive_score": 70,
-    "strategic_value_score": 0.0,
-    "advisory_bonus": 0,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 1,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": [
-          "interactive"
-        ]
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "high",
-    "rfp_type": "unknown",
-    "deadline_status": "open",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "15b9ff68-2745-41d1-8b7c-fab59581460d-919283",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": []
-    },
-    "date_found": "2026-10-27",
-    "scored_at": "2026-10-27T11:39:22.837750",
-    "last_updated": "2026-10-27T11:39:22.837752",
-    "added_date": "2026-10-27",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-10-27T11:39:22.837757",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
     "id": "rfp-0835943eb496",
     "rfp_title": "Strategic Defence Review - Grant Structure Information notice",
     "issuing_entity": "Ministry of Defence",
@@ -7625,94 +7537,6 @@
       {
         "status": "New",
         "date": "2026-11-05T14:03:03.670525",
-        "by": "scanner"
-      }
-    ],
-    "pass_reason": "Deadline elapsed without action"
-  },
-  {
-    "id": "rfp-2b7bfa23272c",
-    "rfp_title": "Supply of SAPU Target Systems",
-    "issuing_entity": "UNITE PROCUREMENT UK LIMITED",
-    "country": "GB",
-    "market": "UK + Ireland",
-    "description": "Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the provision of SAPU Target Systems.\r\n\r\n\r\nOverview\r\nSAPU Target Systems represents a strategic capability requirement aimed at delivering robust, scalable, and secure target management solutions. This opportunity seeks qualified organisations with demonstrated expertise in:\r\n•\tImproved reliability compared to legacy SAPU systems.\r\n•\tAdvanced remote-control functionality.\r\n•\tEnhanced programmability and scenario management.\r\n•\tGreater operational flexibility.\r\n•\tReduced maintenance burden.\r\n•\tA proven and sustainable long-term replacement for existing target systems.\r\n\r\nThe Unite Procurement Platform\r\n(Unite | Simplify indirect procurement with our smarter platform) offers a compliant route to market for UK Public Sector organisations to manage low-value, high-volume procurement.\r\n\r\nHow to Apply\r\nInterested suppliers should register their interest by contacting Unite Procurement UK Limited and provide details of their product range, modification capabilities, and maintenance services. Further information on the onboarding process for the Unite Procurement Platform will be provided upon expression of interest and can also be found at the link attached.\r\nUnite Procurement UK Limited does not intend to appoint a sole supplier for this requirement. Instead, multiple suppliers may be onboarded to the Unite Procurement Platform to ensure a diverse and competitive supply base, supporting flexibility and choice for the Ministry of Defence and associated organisations.\r\nSuppliers are encouraged to express their interest by the stated closing date to ensure early consideration. However, applications to join the Unite Procurement Platform will be welcome at any time beyond the initial deadline. Unite Procurement UK Limited reserves the right to review and onboard new suppliers on a rolling basis to meet evolving r",
-    "budget_eur": 234000,
-    "deadline": "2026-11-24",
-    "relevance_score": 54.1,
-    "win_probability": "Medium",
-    "feature_alignment_score": 0.0,
-    "geographic_fit_score": 100,
-    "budget_fit_score": 100,
-    "timeline_score": 55.7,
-    "competitive_score": 70,
-    "strategic_value_score": 0.0,
-    "advisory_bonus": 6,
-    "feature_breakdown": {
-      "ghg_inventory": {
-        "score": 0,
-        "max": 20,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "modeling_scenarios": {
-        "score": 0,
-        "max": 25,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "financial_economic": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "action_management": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "monitoring_tracking": {
-        "score": 0,
-        "max": 15,
-        "strong_matches": [],
-        "moderate_matches": []
-      },
-      "collaboration_visualization": {
-        "score": 0,
-        "max": 10,
-        "strong_matches": [],
-        "moderate_matches": []
-      }
-    },
-    "competitor_signals": [],
-    "competitor_recommendation": "No competitor signals detected. Neutral competitive landscape.",
-    "positive_signals": [],
-    "edge_case_flags": [],
-    "score_confidence": "high",
-    "rfp_type": "consulting_with_platform",
-    "deadline_status": "closing_soon",
-    "scoring_config_version": "1.0",
-    "source_portal": "Contracts Finder (UK)",
-    "source_url": "5b8abbc2-61e7-4e6a-a3ce-53823d2e3c29-920351",
-    "procurement_process": {
-      "type": "Standard",
-      "rounds": "Single submission",
-      "details": [
-        "Presentation or demo may be required"
-      ]
-    },
-    "date_found": "2026-11-05",
-    "scored_at": "2026-11-05T14:03:03.671704",
-    "last_updated": "2026-11-05T14:03:03.671705",
-    "added_date": "2026-11-05",
-    "status": "Passed",
-    "notes": "",
-    "status_history": [
-      {
-        "status": "New",
-        "date": "2026-11-05T14:03:03.671707",
         "by": "scanner"
       }
     ],
@@ -11580,7 +11404,7 @@
     "description": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK.\r\nWe are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and assessment services, particularly in response to ongoing qualification reform.\r\nAs part of this programme, we are seeking potential suppliers of specialist technology solutions and associated services to support our core awarding and assessment activities.\r\nOur areas of interest include, but are not limited to:\r\n\r\n- Assessment authoring and content management\r\n- Online assessment delivery and associated services\r\n- Assessment marking and results processing\r\n- Qualification and assessment administration\r\n- Customer engagement, marketing and related services\r\n- Supporting technology, integration and data management capabilities\r\nWe recognise that suppliers may specialise in particular areas and do not expect all respondents to provide solutions covering the full scope.\r\nProcurement approach\r\nWe are initially conducting a Request for Information (RFI) to understand potential supplier solutions, capabilities and delivery approaches.\r\nFollowing review of RFI responses, we may shortlist suppliers for participation in subsequent procurement stages, including a formal competitive tender process. Suppliers will be assessed on their ability to meet our requirements and the suitability of their proposed solutions.\r\nHow to respond\r\nInterested suppliers should review the accompanying RFI documentation, which provides further background, requirements, response instructions and submission deadlines.\r\nParticipation in the RFI does not guarantee an invitation to subsequent procurement stages.",
     "budget_eur": null,
     "deadline": "2027-01-08",
-    "relevance_score": 40.4,
+    "relevance_score": 40.0,
     "win_probability": "Medium",
     "feature_alignment_score": 1.0,
     "geographic_fit_score": 100,
@@ -11648,7 +11472,7 @@
     },
     "date_found": "2026-12-09",
     "scored_at": "2026-12-09T20:00:10.287357",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "added_date": "2026-12-09",
     "status": "New",
     "notes": "",
